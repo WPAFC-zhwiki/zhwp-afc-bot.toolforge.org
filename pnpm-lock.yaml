@@ -61,7 +61,7 @@ importers:
         version: 1.9.2
       types-mediawiki-api:
         specifier: ^2.0.0
-        version: 2.0.0
+        version: 2.2.0
       winston:
         specifier: ^3.8.1
         version: 3.17.0
@@ -2461,8 +2461,8 @@ packages:
     resolution: {integrity: sha512-3KS2b+kL7fsuk/eJZ7EQdnEmQoaho/r6KUef7hxvltNA5DR8NAUM+8wJMbJyZ4G9/7i3v5zPBIMN5aybAh2/Jg==}
     engines: {node: '>= 0.4'}
 
-  types-mediawiki-api@2.0.0:
-    resolution: {integrity: sha512-JeAm+5vD0Fe131UBt8ihJyRtXQlO4Zj180mOE3fcsdBLchqn1+ZfWBvJhBknd+hMalJ2H4DmsTzmbtDRB/sSYQ==}
+  types-mediawiki-api@2.2.0:
+    resolution: {integrity: sha512-SeQpwKbq+zax89d1Loek6vtZ9DJj8/hMMxgJutLog9sVGAMcj5YPbzS2QMgV/sQtxCiiZd34VIdUTDsXvyW5Mg==}
 
   types-mediawiki@1.10.1:
     resolution: {integrity: sha512-4TLcsy/lbfpLwwIn2l6lBxCzYYMAsJuQUmwfhkcEWA9yMzBpfcSvfcQQbiTUJPOe4UVghc2BI/3GcPkwXr412Q==}
@@ -5168,7 +5168,7 @@ snapshots:
       possible-typed-array-names: 1.1.0
       reflect.getprototypeof: 1.0.10
 
-  types-mediawiki-api@2.0.0: {}
+  types-mediawiki-api@2.2.0: {}
 
   types-mediawiki@1.10.1:
     dependencies:
